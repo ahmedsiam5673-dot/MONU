@@ -1,0 +1,6 @@
+{
+  "name": "Watch Party - Synchronized Cinema Rooms",
+  "description": "Watch movies and videos synchronized with friends (2 to 5 viewers) with automatic video detection, dynamic capacity control, real-time sync, and live chat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
